@@ -2,7 +2,7 @@
 
 Takes a free-text company search such as "Public software companies with more than 1,000 employees" and returns the companies from a dataset that actually qualify, ranked, with the reasoning trace that led to each verdict.
 
-Built for the Veridion engineering challenge on a dataset of 477 company profiles. The design notes, trade-offs and error analysis are in [WRITEUP.md](WRITEUP.md).
+Built for an engineering challenge on a dataset of 477 company profiles. The design notes, trade-offs and error analysis are in [WRITEUP.md](WRITEUP.md).
 
 ![Web UI: pipeline log on the left, qualified companies on the right](image-2.png)
 
